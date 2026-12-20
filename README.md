@@ -302,3 +302,4 @@ needed to build the binary itself.
 7. Outcome-loop data accumulation — meept issue #40. The re-route detector
    is alive and working (32 resolved outcomes, 4 corrections) but needs more
    multi-turn sessions before session-aware classification is trainable.
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
